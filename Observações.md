@@ -1,0 +1,15 @@
+# Observações:
+- **Durante a execução, você terá a opção de selecionar o Webdriver que deseja utilizar, além de selecionar o idioma do navegador.**
+    - **Certifique-se de que escolheu a opção de idioma compatível com seu navegador, assim como a do Webdriver**
+- **O bot exibira uma mensagem contendo a hashtag/perfil atual e a data/hora que inciou o ciclo em cada referência. Também atualizará o número de perfis/hashtags totais que já foram interagidos e data/hora que os finalizou.**
+- **Modo apenas like: Da like em 1 foto a cada 1-2 min.**
+- **Modo apenas comentar: Comenta 1 foto a cada 6-10min**
+- **Modo like e comentar:**
+	- *No modo hashtags – Da like a cada 1-2 min e comenta 1x a cada 10 fotos.*
+	- *No modo perfil – Comenta a cada 10 fotos e da like em 3-6 fotos de cada perfil.*
+- **Modo Trending Hashtags coleta o top 5 das últimas 24h no twitter.**
+    - Repita o passo 2.5 do tópico [Utilizando!](#utilizando) sempre que desejar atualizar a lista de # do dia. Caso contrario, ele mantera as # antigas. 
+    - *Ele cria um arquivo chamado [top_5_hashtags_do_dia.txt](https://github.com/drbuche/InstaBot/blob/master/instabot/top_5_hashtags_do_dia.txt), que armazena as # utilizadas na ultima execução. Este arquivo é sobrescrito a cada execução*
+- **Use bot com bom senso, como se ele imitasse uma pessoa real. Sugiro rodar entre as 7h da manhã até as 00 horas, em um período de 3-8 horas por dia, deixe alguns dias sem utilizar, etc...**
+- **O tempo entre os comentários no modo like+comentar ainda está em teste.**
+- **Caso tenha o erro 'Failed to Load.' e não consiga carregar fotos e perfis, tente apagar o arquivo 'geckodriver.log' dentro da pasta instabot, ele é gerado automaticamente ao executar o aplicativo. Além disso, limpe os cookies dos navegadores e certifique-se que não possui outros dispositivos acessando sua conta ao mesmo tempo pelo navegador.** 
