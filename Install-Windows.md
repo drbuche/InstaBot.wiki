@@ -51,6 +51,7 @@ conda install scrapy
 conda install selenium
 ```   
     
+### Install WebDriver
 
 - Download the Webdriver for the browser: [Chrome](https://chromedriver.chromium.org/downloads) or [Firefox](https://github.com/mozilla/geckodriver/releases).
     
