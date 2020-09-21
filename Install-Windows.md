@@ -1,3 +1,4 @@
+
 # Windows Installation Tutorial
 
 ### Requirements
@@ -20,35 +21,32 @@ cd InstaBot
 
 ### Install Requirements
 - Download [Python](https://www.python.org/downloads/) and install. (remember to check the Path option)
-   
-- Update the pip at the prompt with the command:
- ```sh
+
+```sh
+# note: if you have python 2 installed, should you use pip3 instead of pip.
+# upgrade pip to the latest version (optional)
+pip install --upgrade pip
 -m pip install --upgrade pip
 
-or 
-
-pip install --upgrade pip 
-```
-
-- Install Selenium with the command:
-```sh
+# install selenium
 pip install selenium
-```
-- Install Scrapy with the command:
-```sh
+
+# install scrapy
 pip install scrapy
 ```
+   
+
 - If you have problems installing Scrapy, you should download [Anaconda](https://www.anaconda.com/products/individual).
     - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
 ```sh
 conda install scrapy
-```
 
-   - All procedures related to the `Scrapy` commands of the topic [Using!](#using), must be performed within this prompt.
-   - If you prefer, you can install selenium inside Anaconda, after that you can perform all InstaBot commands within this prompt.
+# All procedures related to the `Scrapy` commands of the topic [Using!](#using), must be performed within this prompt.
+# If you prefer, you can install selenium inside Anaconda, after that you can perform all InstaBot commands within this prompt.
 
-```sh
 conda install selenium
+conda install Scrapy
+
 ```   
     
 ### Install WebDriver
