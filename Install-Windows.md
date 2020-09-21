@@ -8,6 +8,16 @@
 - Windows 
 
 
+### Setup
+```sh
+# clone repository
+git clone https://github.com/drbuche/InstaBot.git
+
+# go to the cloned folder
+cd InstaBot
+
+```
+
 ### Install Requirements
 - Download [Python](https://www.python.org/downloads/) and install. (remember to check the Path option)
    
