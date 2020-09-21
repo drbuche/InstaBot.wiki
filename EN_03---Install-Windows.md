@@ -14,8 +14,8 @@
 # clone repository
 git clone https://github.com/drbuche/InstaBot.git
 
-# go to the cloned folder
-cd InstaBot
+# go to the cloned folder - ex:
+cd C: \Users\Download\instabot\instabot
 
 ```
 
