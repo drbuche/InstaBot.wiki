@@ -27,7 +27,7 @@ scrapy runspider scrapy_twitter.py
 
 - Windows:
 ```sh
-cd C:\Users\etc\etc\até_o_local_do_main_bot.py
+cd C:\Users\etc\etc\folder_name_contains_mainbot
 
 python main_bot.py
 ```
