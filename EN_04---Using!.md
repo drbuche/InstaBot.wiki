@@ -27,7 +27,9 @@ scrapy runspider scrapy_twitter.py
 
 - Windows:
 ```sh
-cd C:\Users\etc\etc\folder_name_contains_mainbot
+# change according to the path of your folder
+
+cd C: \Users\Download\instabot\instabot
 
 python main_bot.py
 ```
