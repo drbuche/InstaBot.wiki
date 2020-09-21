@@ -1,4 +1,4 @@
-# Linux Installation Tutorial
+# Mac OSX Installation Tutorial
 
 ### Requirements
 - python 3 with pip
