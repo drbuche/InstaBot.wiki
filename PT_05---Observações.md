@@ -8,7 +8,7 @@
 	- *No modo hashtags – Da like a cada 1-2 min e comenta 1x a cada 10 fotos.*
 	- *No modo perfil – Comenta a cada 10 fotos e da like em 3-6 fotos de cada perfil.*
 - **Modo Trending Hashtags coleta o top 5 das últimas 24h no twitter.**
-    - Repita o passo 2.5 do tópico [Utilizando!](#utilizando) sempre que desejar atualizar a lista de # do dia. Caso contrario, ele mantera as # antigas. 
+    - Repita o passo 2.5 do tópico [Utilizando!](https://github.com/drbuche/InstaBot/wiki/PT_04---Utilizando!) sempre que desejar atualizar a lista de # do dia. Caso contrario, ele mantera as # antigas. 
     - *Ele cria um arquivo chamado [top_5_hashtags_do_dia.txt](https://github.com/drbuche/InstaBot/blob/master/instabot/top_5_hashtags_do_dia.txt), que armazena as # utilizadas na ultima execução. Este arquivo é sobrescrito a cada execução*
 - **Use bot com bom senso, como se ele imitasse uma pessoa real. Sugiro rodar entre as 7h da manhã até as 00 horas, em um período de 3-8 horas por dia, deixe alguns dias sem utilizar, etc...**
 - **O tempo entre os comentários no modo like+comentar ainda está em teste.**
