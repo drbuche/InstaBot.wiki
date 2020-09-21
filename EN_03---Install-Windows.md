@@ -40,14 +40,14 @@ pip install scrapy
     - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
 ```sh
 conda install scrapy
-
-# All procedures related to the `Scrapy` commands of the topic Using!, must be performed within this prompt.
-# If you prefer, you can install selenium inside Anaconda, after that you can perform all InstaBot commands within this prompt.
-
 conda install selenium
 conda install Scrapy
 
 ```   
+
+- All procedures related to the `Scrapy` commands of the topic [Using!](https://github.com/drbuche/InstaBot/wiki/EN_04---Using!), must be performed within this prompt.
+- You can perform all InstaBot commands within this prompt.
+
     
 ### Install WebDriver
 
