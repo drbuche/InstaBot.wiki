@@ -41,7 +41,7 @@ pip install scrapy
 ```sh
 conda install scrapy
 
-# All procedures related to the `Scrapy` commands of the topic [Using!](#using), must be performed within this prompt.
+# All procedures related to the `Scrapy` commands of the topic Using!, must be performed within this prompt.
 # If you prefer, you can install selenium inside Anaconda, after that you can perform all InstaBot commands within this prompt.
 
 conda install selenium
