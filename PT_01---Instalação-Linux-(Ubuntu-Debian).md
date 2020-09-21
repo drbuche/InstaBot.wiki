@@ -1,35 +1,35 @@
 # Tutorial de Instalação Linux
 
 ### Requisitos
-- python 3 with pip
-- scrapy
-- selenium
-- seu webdriver favorito (firefox é altamente recomendado)
-- linux (baseado em ubuntu/debian)
+- Python 3 with pip
+- Scrapy
+- Selenium
+- Seu webdriver favorito (firefox é altamente recomendado)
+- Linux (baseado em ubuntu/debian)
 
 ### Inicialização
 ```sh
-# baixar repositório
+# Baixar repositório
 git clone https://github.com/drbuche/InstaBot.git
 
-# acessar a pasta clonada
+# Acessar a pasta clonada
 cd InstaBot
 
-# atribuir permissões
+# Atribuir permissões
 chmod +x scrapy_twitter.py
 chmod +x main_bot.py
 ```
 
 ### Instalar Requisitos
 ```sh
-# atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
-# atualizando o pip para versão mais recente (opcional)
+# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
+# Atualizando o pip para versão mais recente (opcional)
 pip install --upgrade pip
 
-# instalando selenium
+# Instalando selenium
 pip install selenium
 
-# instalando scrapy
+# Instalando scrapy
 pip install scrapy
 ```
 
@@ -58,4 +58,20 @@ unzip chromedriver_linux64.zip
 
 # mover o arquivo para pasta bin
 sudo mv chromedriver /usr/local/bin
+```
+
+### Instalação WebDriver - Para outras versões do navegador.
+
+  - Baixe o Webdriver referente ao navegador: [Chrome](https://chromedriver.chromium.org/downloads) ou [Firefox](https://github.com/mozilla/geckodriver/releases).
+    - Certifique-se de que a versão do Webdriver é compatível com a do seu navegador!
+    - Caso tenha problema com algum navegador, tente com outro.
+    - **Indico a utilização do Firefox, pois o Chrome apresenta alguns problemas de compatibilidade com o modo 'Comment'.**
+  - Mova o Webdriver (apenas o driver e não a pasta!) para:
+   ```sh
+sudo mv ~/local_do_driver/driver /usr/local/bin
+
+ou
+
+sudo mv ~/local_do_driver/driver /usr/bin
+
 ```
