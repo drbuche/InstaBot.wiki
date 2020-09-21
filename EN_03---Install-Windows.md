@@ -2,7 +2,7 @@
 # Windows Installation Tutorial
 
 ### Requirements
-- Python 3 with pip
+- Python 3 with pip or download the file folder by clicking on the green button written "CODE".
 - Scrapy
 - selenium
 - Your favorite Webdriver (firefox highly recommended)
