@@ -1,0 +1,46 @@
+# Using!
+- 1 - In [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) put the references in the list (*you can open it with any Notepad or using an IDE*) .
+    - If the search is made for hashtags, place the hashtags you want to perform the search in the 'hashtags' list or, if you choose Trending Hashtags, make sure you have performed the scraping (step 2.5).
+    - If you prefer to perform the process on followers of a specific profile, fill out the ‘perfis’ list with the profiles you want to interact with. This will make you interact with the last 120 followers of this profile.
+
+- 2 - Put the comments you want to comment on the respective lists:
+
+	- **first_word**: It will always be the first element of the sentence.
+    - **complement**: It can be the element right after the 'first_word' or it can be the first element of the sentence, with an emoji right after it.
+    - **emoji**: Emoticon that will always be the last element of the sentence.
+    - **Note: Emoticons don't usually work on Chrome, only on Firefox.** 
+    - ***These lists are used to create random phrases, joining different elements randomly for each comment. The more words in each group the better!***
+
+- 2.5 - If you chose to use the 'Trending Hashtags' mode, we need to perform the scraping manually:
+    - Open the terminal in the folder containing the [scrapy_twitter.py](https://github.com/drbuche/InstaBot/blob/master/instabot/scrapy_twitter.py)
+    - Enter the command:
+```sh
+scrapy runspider scrapy_twitter.py
+```
+		        	
+3 - Open the terminal inside the folder that contains the file [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) and use the command:
+ 
+- Linux:
+```sh
+./main_bot.py
+```
+
+- Windows:
+```sh
+cd C:\Users\etc\etc\até_o_local_do_main_bot.py
+
+python main_bot.py
+```
+
+
+3.5 If you have any problems with python execution, change the first line of the module [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) to:
+    
+ ```sh
+#!/usr/bin/env python 
+
+ou
+
+#!/usr/bin/env python3 
+```
+- 4 – ?????
+- 5 – profit!
