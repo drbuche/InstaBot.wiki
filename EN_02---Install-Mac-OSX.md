@@ -64,3 +64,20 @@ unzip chromedriver_linux64.zip
 sudo mv chromedriver /usr/local/bin
 
 ```
+
+### Installation WebDriver - For other browser versions.
+
+- Download the Webdriver for the browser: [Chrome](https://chromedriver.chromium.org/downloads) or [Firefox](https://github.com/mozilla/geckodriver/releases).
+    
+    - Make sure that the version of Webdriver is compatible with that of your browser!
+    - If you have a problem with any browser, try another.
+    - **I indicate the use of Firefox, as Chrome has some compatibility problems with the 'Comment' mode.** 
+    - Move the Webdriver (only the driver and not the folder!) to bin path.
+```sh
+# unzip the file
+unzip drivername.zip
+
+# move the file to bin path
+sudo mv drivername /usr/local/bin
+
+```
