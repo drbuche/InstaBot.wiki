@@ -12,8 +12,8 @@
 # Clone repository or download the file folder by clicking on the green button written "CODE".
 git clone https://github.com/drbuche/InstaBot.git
 
-# Go to the cloned folder
-cd InstaBot
+# Go to the cloned folder - ex:
+cd ~/Downloads/instabot/instabot
 
 # Grant permissions
 chmod +x scrapy_twitter.py
