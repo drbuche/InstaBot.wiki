@@ -7,7 +7,7 @@
 - your favorite webdriver (firefox highly recommended)
 - linux (ubuntu/debian based)
 
-### Setupping
+### Setup
 ```sh
 # clone repository
 git clone https://github.com/drbuche/InstaBot.git
