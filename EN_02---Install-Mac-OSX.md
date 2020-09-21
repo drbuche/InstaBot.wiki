@@ -1,14 +1,15 @@
 # Mac OSX Installation Tutorial
 
 ### Requirements
-- python 3 with pip
-- scrapy
-- selenium
-- your favorite webdriver (firefox highly recommended)
+- Python 3 with pip
+- Scrapy
+- Selenium
+- Your favorite webdriver (firefox highly recommended)
+- Mac OSX
 
 ### Setup
 ```sh
-# clone repository
+# clone repository or download the file folder by clicking on the green button written "CODE".
 git clone https://github.com/drbuche/InstaBot.git
 
 # go to the cloned folder
