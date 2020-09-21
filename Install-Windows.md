@@ -1,4 +1,4 @@
-# Linux Installation Tutorial
+# Windows Installation Tutorial
 
 ### Requirements
 - python 3 with pip
