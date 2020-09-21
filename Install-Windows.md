@@ -7,18 +7,6 @@
 - your favorite webdriver (firefox highly recommended)
 - Windows 
 
-### Setupping
-```sh
-# clone repository
-git clone https://github.com/drbuche/InstaBot.git
-
-# go to the cloned folder
-cd InstaBot
-
-# grant permissions
-chmod +x scrapy_twitter.py
-chmod +x main_bot.py
-```
 
 ### Install Requirements
 - Download [Python](https://www.python.org/downloads/) and install. (remember to check the Path option)
