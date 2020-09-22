@@ -10,7 +10,7 @@
 
 ### Inicialização
 ```sh
-# Baixar repositório
+# Clone o repositório com o comando abaixo ou baixe diretamente clicando no botão verde escrito "CODE".
 git clone https://github.com/drbuche/InstaBot.git
 
 # Acessar a pasta clonada
@@ -25,27 +25,69 @@ cd InstaBot
 # Atualizando o pip para versão mais recente (opcional)
 pip install --upgrade pip
 -m pip install --upgrade pip
+```
+- Dependências
 
-# Instalando Selenium
+```sh
+# Você pode usar esse comando para instalar todas as dependências automaticamente
+# Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
+
+pip install -r requirements.txt
+
+
+```
+- Caso tenha algum problema com a instalação automática, faça a instalação manual.
+
+```sh
+# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
+# Atualizando o pip para versão mais recente (opcional)
+pip install --upgrade pip
+
+# Instalando selenium
 pip install selenium
 
 # Instalando scrapy
 pip install scrapy
+
+# Instalando PyYAML
+pip install PyYAML
+
+# Instalando i18n
+pip install python-i18n
 ```
+
    
 
 - Caso tenha problemas na instalação do Scrapy, você deve baixar o [Anaconda](https://www.anaconda.com/products/individual).
     - Após instalar, abra o Anaconda Prompt (anaconda3) e digite o comando:
 
 ```sh
-conda install scrapy
+# Você pode usar esse comando para instalar todas as dependências automaticamente
+# Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
 
-# Caso preferir, você pode instalar o selenium dentro do Anaconda, após isso você pode realizar todos os comandos do InstaBot dentro deste prompt.
+pip install -r requirements.txt
 
-conda install selenium
-conda install Scrapy
 
-```   
+```
+- Caso tenha algum problema com a instalação automática, faça a instalação manual.
+
+```sh
+# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
+# Atualizando o pip para versão mais recente (opcional)
+pip install --upgrade pip
+
+# Instalando selenium
+pip install selenium
+
+# Instalando scrapy
+pip install scrapy
+
+# Instalando PyYAML
+pip install PyYAML
+
+# Instalando i18n
+pip install python-i18n
+```
 - Todos os procedimentos referente aos comandos `Scrapy` do tópidco [Utilizando!](#utilizando) , devem ser realizados dentro deste prompt.   
 
 ### Instalação WebDriver
@@ -54,4 +96,4 @@ conda install Scrapy
     - Certifique-se de que a versão do Webdriver é compatível com a do seu navegador!
     - Caso tenha problema com algum navegador, tente com outro.
     - **Indico a utilização do Firefox, pois o Chrome apresenta alguns problemas de compatibilidade com o modo 'Comment'.**
-    - Mova o Webdriver (apenas o driver e não a pasta!) para a pasta que contém o modulo [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py).
+    - Mova o Webdriver (apenas o driver e não a pasta!) para a pasta do Instabot, que contém o arquivo requirements.txt.
