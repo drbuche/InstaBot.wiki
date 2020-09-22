@@ -15,7 +15,7 @@
 git clone https://github.com/drbuche/InstaBot.git
 
 # go to the cloned folder - ex:
-cd C: \Users\Download\instabot\instabot
+cd C: \Users\Download\instabot
 
 ```
 
@@ -28,20 +28,52 @@ cd C: \Users\Download\instabot\instabot
 pip install --upgrade pip
 -m pip install --upgrade pip
 
-# install selenium
+```
+
+- Dependencies
+
+```sh
+# You can use this command to install all dependencies automatically.
+# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
+
+pip install -r requirements.txt
+
+```
+
+- If you have a problem if automatically install, do the manual installation.
+```sh
+# Install selenium
 pip install selenium
 
-# install scrapy
+# Install scrapy
 pip install scrapy
+
+# Install PyYAML
+pip install PyYAML
+
+# Install i18n
+pip install python-i18n
 ```
-   
+
 
 - If you have problems installing Scrapy, you should download [Anaconda](https://www.anaconda.com/products/individual).
     - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
+
+```sh
+# You can use this command to install all dependencies automatically.
+# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
+
+pip install -r requirements.txt
+
+```
+- If you have a problem if automatically install, do the manual installation.
+
 ```sh
 conda install scrapy
 conda install selenium
 conda install Scrapy
+conda install python-i18n
+conda install PyYAML
 
 ```   
 
