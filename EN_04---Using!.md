@@ -23,11 +23,19 @@ scrapy runspider scrapy_twitter.py
 - Linux:
 ```sh
 python ./instabot/
+
+# or
+
+python3 ./instabot/
 ```
 
 - Mac OSX:
 ```sh
 python ./instabot/
+
+# or
+
+python3 ./instabot/
 ```
 
 - Windows:
