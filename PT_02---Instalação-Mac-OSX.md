@@ -37,7 +37,17 @@ pip install --upgrade pip
 # Você pode usar esse comando para instalar todas as dependências automaticamente
 # Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
 
+sudo apt-get update
+
+sudo apt install python-pip
+sudo apt install python3-pip
+
+pip install --upgrade pip
+pip3 install --upgrade pip
+
 pip install -r requirements.txt
+
+pip3 install -r requirements.txt
 
 
 ```
