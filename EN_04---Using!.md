@@ -1,5 +1,5 @@
 # Using!
-- 1 - In [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) put the references in the list (*you can open it with any Notepad or using an IDE*) .
+- 1 - In [__main__.py](https://github.com/drbuche/InstaBot/blob/master/instabot/__main__.py) put the references in the list (*you can open it with any Notepad or using an IDE*).
     - If the search is made for hashtags, place the hashtags you want to perform the search in the 'hashtags' list or, if you choose Trending Hashtags, make sure you have performed the scraping (step 2.5).
     - If you prefer to perform the process on followers of a specific profile, fill out the ‘perfis’ list with the profiles you want to interact with. This will make you interact with the last 120 followers of this profile.
 
@@ -18,25 +18,30 @@
 scrapy runspider scrapy_twitter.py
 ```
 		        	
-3 - Open the terminal inside the folder that contains the file [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) and use the command:
+3 - Open the terminal inside Instabot folder, that contains the file [requirements.txt](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) and use the command:
  
 - Linux:
 ```sh
-./main_bot.py
+python ./instabot/
+```
+
+- Mac OSX:
+```sh
+python ./instabot/
 ```
 
 - Windows:
 ```sh
 # change according to the path of your folder
 
-cd C: \Users\Download\instabot\instabot
+cd C: \Users\Download\instabot
 
-python main_bot.py
+python instabot
 ```
 
 
-3.5 If you have any problems with python execution, change the first line of the module [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py) to:
-    
+3.5 If you have any problems with python execution, change the first line of the module [__main__.py](https://github.com/drbuche/InstaBot/blob/master/instabot/__main__.py) to:
+
  ```sh
 #!/usr/bin/env python 
 
@@ -44,5 +49,7 @@ ou
 
 #!/usr/bin/env python3 
 ```
+*(you can open it with any Notepad or using an IDE).*
+
 - 4 – ?????
 - 5 – profit!
