@@ -17,7 +17,7 @@ cd ~/Downloads/instabot/instabot
 
 # grant permissions
 chmod +x scrapy_twitter.py
-chmod +x main_bot.py
+chmod +x __main__.py
 ```
 
 ### Install Requirements
