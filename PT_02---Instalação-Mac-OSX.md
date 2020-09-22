@@ -9,7 +9,7 @@
 
 ### Inicialização
 ```sh
-# Baixar repositório
+# Clone o repositório com o comando abaixo ou baixe diretamente clicando no botão verde escrito "CODE".
 git clone https://github.com/drbuche/InstaBot.git
 
 # Acessar a pasta clonada
@@ -17,11 +17,11 @@ cd InstaBot
 
 # Atribuir permissões
 chmod +x scrapy_twitter.py
-chmod +x main_bot.py
+chmod +x __main__.py
 ```
 
 ### Instalar Requisitos
-**Nota, caso não tenha Python3 instalado, você pode utilizar o [Homebrew](https://brew.sh).**
+**Nota: caso não tenha Python3 instalado, você pode utilizar o [Homebrew](https://brew.sh).**
 
 ```sh
 # install python3 (caso não tenha)
@@ -30,12 +30,35 @@ brew install python@3.8
 # Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
 # Atualizando o pip para versão mais recente
 pip install --upgrade pip
+```
+- Dependências
 
-# instalando selenium
+```sh
+# Você pode usar esse comando para instalar todas as dependências automaticamente
+# Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
+
+pip install -r requirements.txt
+
+
+```
+- Caso tenha algum problema com a instalação automática, faça a instalação manual.
+
+```sh
+# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
+# Atualizando o pip para versão mais recente (opcional)
+pip install --upgrade pip
+
+# Instalando selenium
 pip install selenium
 
-# instalando scrapy
+# Instalando scrapy
 pip install scrapy
+
+# Instalando PyYAML
+pip install PyYAML
+
+# Instalando i18n
+pip install python-i18n
 ```
 
 ---
