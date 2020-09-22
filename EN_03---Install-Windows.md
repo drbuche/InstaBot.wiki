@@ -88,4 +88,4 @@ conda install PyYAML
     - Make sure that the version of Webdriver is compatible with that of your browser!
     - If you have a problem with any browser, try another.
     - **I indicate the use of Firefox, as Chrome has some compatibility problems with the 'Comment' mode.** 
-    - Move the Webdriver (only the driver and not the folder!) To the folder containing the module [main_bot.py](https://github.com/drbuche/InstaBot/blob/master/instabot/main_bot.py).
+    - Move the Webdriver (only the driver and not the folder!) to the Instabot folder, that contains the file requirements.txt.
