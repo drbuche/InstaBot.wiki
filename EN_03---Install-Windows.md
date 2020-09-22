@@ -11,7 +11,7 @@
 
 ### Setup
 ```sh
-# clone repository
+# clone repository or download the file folder by clicking on the green button written "CODE".
 git clone https://github.com/drbuche/InstaBot.git
 
 # go to the cloned folder - ex:
