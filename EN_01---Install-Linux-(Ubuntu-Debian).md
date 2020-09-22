@@ -21,11 +21,23 @@ chmod +x __main__.py
 ```
 
 ### Install Requirements
+
+
 ```sh
 # You can use this command to install all dependencies automatically.
 # Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
 
+sudo apt-get update
+
+sudo apt install python-pip
+sudo apt install python3-pip
+
+pip install --upgrade pip
+pip3 install --upgrade pip
+
 pip install -r requirements.txt
+
+pip3 install -r requirements.txt
 
 
 ```
