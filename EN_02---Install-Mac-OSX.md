@@ -31,13 +31,38 @@ brew install python@3.8
 # upgrade pip to the latest version (optional)
 pip install --upgrade pip
 
-# install selenium
-pip install selenium
-
-# install scrapy
-pip install scrapy
 ```
 
+- Dependencies
+
+```sh
+# You can use this command to install all dependencies automatically.
+# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
+
+pip install -r requirements.txt
+
+
+```
+
+- If you have a problem if automatically install, do the manual installation.
+
+```sh
+# Note: if you have python 2 installed, should you use pip3 instead of pip.
+# Upgrade pip to the latest version (optional)
+pip install --upgrade pip
+
+# Install selenium
+pip install selenium
+
+# Install scrapy
+pip install scrapy
+
+# Install PyYAML
+pip install PyYAML
+
+# Install i18n
+pip install python-i18n
+```
 ---
 
 ### Install WebDriver
