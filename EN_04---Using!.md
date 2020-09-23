@@ -8,16 +8,18 @@
 
 - 2 - Put the comments you want to comment on the respective lists:
 
-	- **first_word**: It will always be the first element of the sentence.
-    - **complement**: It can be the element right after the 'first_word' or it can be the first element of the sentence, with an emoji right after it.
-    - **emoji**: Emoticon that will always be the last element of the sentence.
-    - **Note: Emoticons don't usually work on Chrome, only on Firefox.** 
+	- `primeira_palavra`: It will always be the first element of the sentence.
+    - `complemento`: It can be the element right after the 'first_word' or it can be the first element of the sentence, with an emoji right after it.
+    - `emoji`: Emoticon that will always be the last element of the sentence.
+        - **Note: Emoticons don't usually work on Chrome, only on Firefox.** 
     - ***These lists are used to create random phrases, joining different elements randomly for each comment. The more words in each group the better!***
 
 - 2.5 - If you chose to use the 'Trending Hashtags' mode, we need to perform the scraping manually:
     - Open the terminal in the folder containing the [scrapy_twitter.py](https://github.com/drbuche/InstaBot/blob/master/instabot/scrapy_twitter.py)
     - Enter the command:
 ```sh
+cd C: \Users\Download\InstaBot\instabot
+
 scrapy runspider scrapy_twitter.py
 ```
 		        	
@@ -25,19 +27,19 @@ scrapy runspider scrapy_twitter.py
  
 - Linux:
 ```sh
+cd ./Download/InstaBot/
+
 python ./instabot/
-
 # or
-
 python3 ./instabot/
 ```
 
 - Mac OSX:
 ```sh
+cd ./Download/InstaBot/
+
 python ./instabot/
-
 # or
-
 python3 ./instabot/
 ```
 
@@ -56,7 +58,7 @@ python instabot
  ```sh
 #!/usr/bin/env python 
 
-ou
+or
 
 #!/usr/bin/env python3 
 ```
