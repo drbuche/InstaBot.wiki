@@ -1,7 +1,10 @@
 # Utilizando!
 - 1 – Em [__main__.py](https://github.com/drbuche/InstaBot/blob/master/instabot/__main__.py) coloque as referências na lista (*você pode abri-lo com qualquer Notepad ou utilizando uma IDE*) .
-    - Caso a busca seja feita for hashtags, coloque as hashtags que deseja realizar a busca dentro da lista 'hashtags' ou, caso opte por Trending Hashtags,  certifique-se de ter realizado o scraping (passo 2.5).
-    - Caso prefira realizar o processo em seguidores de um perfil especifico, preencha a lista ‘perfis’ com os perfis que deseja interagir. Isso fará com que você interaja com os 120 últimos seguidores deste perfil.
+    - Caso a busca seja feita for hashtags, coloque as hashtags que deseja realizar a busca dentro da lista `hashtags` ou, caso opte por Trending Hashtags,  certifique-se de ter realizado o scraping (passo 2.5).
+    - Caso prefira realizar o processo em seguidores de um perfil especifico, preencha a lista `perfis` com os perfis que deseja interagir. Isso fará com que você interaja com os 120 últimos seguidores deste perfil.
+    - Caso prefira realizar o processo interagindo com fotos ligadas a um local, preencha a lista `local` com os links que deseja interagir. Isso fará com que você interaja com fotos que foram marcadas nesses locais.
+       - Obs: o link deve ter o seguinte formato -> `'https://www.instagram.com/explore/locations/214448557/cuiaba-brazil/'`
+ 
 
 - 2 – Coloque os comentários que deseja comentar nas respectivas listas:
 
