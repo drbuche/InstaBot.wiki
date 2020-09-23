@@ -2,7 +2,7 @@
 # Windows Installation Tutorial
 
 ### Requirements
-- Python 3 with pip or download the file folder by clicking on the green button written "CODE".
+- Python 3 
 - Scrapy
 - selenium
 - Your favorite Webdriver (firefox highly recommended)
@@ -21,11 +21,14 @@ cd C: \Users\Download\instabot
 
 ### Install Requirements
 - Download [Python](https://www.python.org/downloads/) and install. (remember to check the Path option)
-
 - Download [Anaconda](https://www.anaconda.com/products/individual).
     - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
 ```sh
 # note: if you have python 2 installed, should you use pip3 instead of pip.
+# You can use this command to install all dependencies automatically.
+# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
+
+cd C: \Users\Download\instabot
 
 pip install --upgrade pip
 -m pip install --upgrade pip
@@ -33,19 +36,18 @@ pip install --upgrade pip
 pip3 install --upgrade pip
 -m pip3 install --upgrade pip
 
-# You can use this command to install all dependencies automatically.
-# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
-
-cd C: \Users\Download\instabot
-
 pip install -r requirements.txt
-
 pip3 install -r requirements.txt
 
 ```
 - If you have a problem if automatically install, do the manual installation.
 
 ```sh
+# Note: if you still have a problem, change the term conda to pip or pip3
+
+pip3 install --upgrade pip
+pip install --upgrade pip
+
 conda install scrapy
 conda install selenium
 conda install Scrapy
@@ -85,6 +87,8 @@ pip3 install -r requirements.txt
 
 - If you have a problem if automatically install, do the manual installation.
 ```sh
+# Note: if you have python 2 installed, you may need to use pip3 instead of pip.
+
 # Install selenium
 pip install selenium
 pip3 install selenium
