@@ -14,7 +14,7 @@
 git clone https://github.com/drbuche/InstaBot.git
 
 # Acessar a pasta clonada
-cd InstaBot
+cd C: \Users\Download\instabot
 
 ```
 
@@ -25,6 +25,7 @@ cd InstaBot
 
 ```sh
 # Você pode usar esse comando para instalar todas as dependências automaticamente
+# Dependendo das versões do Python em seu computador, o comando pip pode variar entre pip e pip3, deixei as 2 opções abaixo.
 # Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
 
 cd C: \Users\Download\instabot
@@ -44,8 +45,9 @@ pip3 install -r requirements.txt
 - Caso tenha algum problema com a instalação automática, faça a instalação manual.
 
 ```sh
-# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
-# Atualizando o pip para versão mais recente (opcional)
+# Atenção: caso ainda tenha problema, troque o termo conda por pip ou pip3
+
+pip3 install --upgrade pip
 pip install --upgrade pip
 
 conda install scrapy
@@ -61,7 +63,7 @@ conda install PyYAML
 ### Sem Anaconda (Não recomendado)
 
 ```sh
-# Atualizando o pip para versão mais recente (opcional)
+# Atualizando o pip para versão mais recente
 pip install --upgrade pip
 -m pip install --upgrade pip
 
@@ -84,9 +86,6 @@ pip3 install -r requirements.txt
 
 ```sh
 # Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
-# Atualizando o pip para versão mais recente (opcional)
-pip install --upgrade pip
-pip3 install --upgrade pip
 
 # Instalando selenium
 pip install selenium
