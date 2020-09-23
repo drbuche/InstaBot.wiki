@@ -8,9 +8,9 @@
 
 - 2 – Coloque os comentários que deseja comentar nas respectivas listas:
 
-	- **primeira_palavra**: Será sempre o primeiro elemento da sentença.
-	- **complemento**: Pode ser o elemento logo após a 'primeira_palavra' ou ser o primeiro elemento da sentença, com um emoji logo em seguida.
-	- **emoji**: Emoticon que será sempre o último elemento da sentença.
+	- `primeira_palavra`: Será sempre o primeiro elemento da sentença.
+	- `complemento`: Pode ser o elemento logo após a 'primeira_palavra' ou ser o primeiro elemento da sentença, com um emoji logo em seguida.
+	- `emoji`: Emoticon que será sempre o último elemento da sentença.
 	    - **Obs: Emoticons não costumam funcionar no Chrome, apenas no Firefox.* 	
 	- **Estas listas servem para criar frases aleatórias, unindo elementos distintos de forma randomica para cada comentário. Quanto mais palavras em cada grupo melhor!**
 
@@ -18,6 +18,8 @@
     - Abra o terminal na pasta que contém o [scrapy_twitter.py](https://github.com/drbuche/InstaBot/blob/master/instabot/scrapy_twitter.py)
     - Digite o comando:
 ```sh
+cd C: \Users\Download\InstaBot\instabot
+
 scrapy runspider scrapy_twitter.py
 ```
 		        	
@@ -25,26 +27,26 @@ scrapy runspider scrapy_twitter.py
  
 - Linux:
 ```sh
+cd ./Download/InstaBot/
+
 python ./instabot/
-
 # or
-
 python3 ./instabot/
 ```
 
 - Mac OSX:
 ```sh
+cd ./Download/InstaBot/
+
 python ./instabot/
-
 # or
-
 python3 ./instabot/
 ```
 
 - Windows:
 ```sh
 # O caminho deve levar até sua pasta Instabot, a mesma que contém o arquivo requirements.txt.
-cd C:\Users\Download\xyxko\Instabot
+cd C: \Users\Download\instabot
 
 python instabot
 ```
