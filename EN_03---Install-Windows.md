@@ -28,6 +28,9 @@ cd C: \Users\Download\instabot
 pip install --upgrade pip
 -m pip install --upgrade pip
 
+pip3 install --upgrade pip
+-m pip3 install --upgrade pip
+
 ```
 
 - Dependencies
@@ -38,21 +41,28 @@ pip install --upgrade pip
 
 pip install -r requirements.txt
 
+pip3 install -r requirements.txt
+
 ```
 
 - If you have a problem if automatically install, do the manual installation.
 ```sh
 # Install selenium
 pip install selenium
+pip3 install selenium
 
 # Install scrapy
 pip install scrapy
+pip3 install scrapy
 
 # Install PyYAML
 pip install PyYAML
+pip3 install PyYAML
 
 # Install i18n
 pip install python-i18n
+pip3 install python-i18n
+
 ```
 
 
@@ -64,6 +74,8 @@ pip install python-i18n
 # Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
 
 pip install -r requirements.txt
+
+pip3 install -r requirements.txt
 
 ```
 - If you have a problem if automatically install, do the manual installation.
