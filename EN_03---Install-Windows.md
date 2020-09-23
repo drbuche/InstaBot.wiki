@@ -89,8 +89,8 @@ conda install PyYAML
 
 ```   
 
-- All procedures related to the `Scrapy` commands of the topic [Using!](https://github.com/drbuche/InstaBot/wiki/EN_04---Using!), must be performed within this prompt.
-- You can perform all InstaBot commands within this prompt.
+- All procedures related to commands of the topic [Using!](https://github.com/drbuche/InstaBot/wiki/EN_04---Using!), must be performed within this prompt.
+- You can perform all InstaBot commands within this Conda prompt.
 
     
 ### Install WebDriver
