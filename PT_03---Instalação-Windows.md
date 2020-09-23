@@ -27,6 +27,8 @@ cd InstaBot
 # Você pode usar esse comando para instalar todas as dependências automaticamente
 # Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
 
+cd C: \Users\Download\instabot
+
 pip install --upgrade pip
 -m pip install --upgrade pip
 
