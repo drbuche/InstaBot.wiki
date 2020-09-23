@@ -26,7 +26,7 @@ cd C: \Users\Download\instabot
     - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
 ```sh
 # note: if you have python 2 installed, should you use pip3 instead of pip.
-# upgrade pip to the latest version (optional)
+
 pip install --upgrade pip
 -m pip install --upgrade pip
 
