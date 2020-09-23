@@ -22,6 +22,42 @@ cd C: \Users\Download\instabot
 ### Install Requirements
 - Download [Python](https://www.python.org/downloads/) and install. (remember to check the Path option)
 
+- Download [Anaconda](https://www.anaconda.com/products/individual).
+    - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
+```sh
+# note: if you have python 2 installed, should you use pip3 instead of pip.
+# upgrade pip to the latest version (optional)
+pip install --upgrade pip
+-m pip install --upgrade pip
+
+pip3 install --upgrade pip
+-m pip3 install --upgrade pip
+
+# You can use this command to install all dependencies automatically.
+# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
+
+pip install -r requirements.txt
+
+pip3 install -r requirements.txt
+
+```
+- If you have a problem if automatically install, do the manual installation.
+
+```sh
+conda install scrapy
+conda install selenium
+conda install Scrapy
+conda install python-i18n
+conda install PyYAML
+
+```   
+
+- All procedures related to commands of the topic [Using!](https://github.com/drbuche/InstaBot/wiki/EN_04---Using!), must be performed within this prompt.
+- You can perform all InstaBot commands within this Conda prompt.
+
+
+### **Without Anaconda. (not recommended)**
+
 ```sh
 # note: if you have python 2 installed, should you use pip3 instead of pip.
 # upgrade pip to the latest version (optional)
@@ -66,31 +102,7 @@ pip3 install python-i18n
 ```
 
 
-- If you have problems installing Scrapy, you should download [Anaconda](https://www.anaconda.com/products/individual).
-    - After installing, open the Anaconda Prompt (anaconda3) and enter the command:
 
-```sh
-# You can use this command to install all dependencies automatically.
-# Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
-
-pip install -r requirements.txt
-
-pip3 install -r requirements.txt
-
-```
-- If you have a problem if automatically install, do the manual installation.
-
-```sh
-conda install scrapy
-conda install selenium
-conda install Scrapy
-conda install python-i18n
-conda install PyYAML
-
-```   
-
-- All procedures related to commands of the topic [Using!](https://github.com/drbuche/InstaBot/wiki/EN_04---Using!), must be performed within this prompt.
-- You can perform all InstaBot commands within this Conda prompt.
 
     
 ### Install WebDriver
