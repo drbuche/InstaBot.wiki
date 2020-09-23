@@ -25,6 +25,9 @@ cd InstaBot
 # Atualizando o pip para versão mais recente (opcional)
 pip install --upgrade pip
 -m pip install --upgrade pip
+
+pip3 install --upgrade pip
+-m pip3 install --upgrade pip
 ```
 - Dependências
 
@@ -34,6 +37,8 @@ pip install --upgrade pip
 
 pip install -r requirements.txt
 
+pip3 install -r requirements.txt
+
 
 ```
 - Caso tenha algum problema com a instalação automática, faça a instalação manual.
@@ -42,18 +47,23 @@ pip install -r requirements.txt
 # Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
 # Atualizando o pip para versão mais recente (opcional)
 pip install --upgrade pip
+pip3 install --upgrade pip
 
 # Instalando selenium
 pip install selenium
+pip3 install selenium
 
 # Instalando scrapy
 pip install scrapy
+pip3 install scrapy
 
 # Instalando PyYAML
 pip install PyYAML
+pip3 install PyYAML
 
 # Instalando i18n
 pip install python-i18n
+pip3 install python-i18n
 ```
 
    
@@ -66,6 +76,7 @@ pip install python-i18n
 # Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
 
 pip install -r requirements.txt
+pip3 install -r requirements.txt
 
 
 ```
@@ -76,19 +87,14 @@ pip install -r requirements.txt
 # Atualizando o pip para versão mais recente (opcional)
 pip install --upgrade pip
 
-# Instalando selenium
-pip install selenium
-
-# Instalando scrapy
-pip install scrapy
-
-# Instalando PyYAML
-pip install PyYAML
-
-# Instalando i18n
-pip install python-i18n
+conda install scrapy
+conda install selenium
+conda install Scrapy
+conda install python-i18n
+conda install PyYAML
 ```
-- Todos os procedimentos referente aos comandos `Scrapy` do tópidco [Utilizando!](#utilizando) , devem ser realizados dentro deste prompt.   
+- Todos os procedimentos referentes aos comandos do tópidco [Utilizando!](#utilizando) , devem ser realizados dentro deste prompt. 
+- Você sempre deve utilizar o Bot com Anaconda Prompt.  
 
 ### Instalação WebDriver
 
