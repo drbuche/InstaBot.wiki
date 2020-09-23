@@ -36,6 +36,8 @@ pip3 install --upgrade pip
 # You can use this command to install all dependencies automatically.
 # Open the terminal in the Instabot folder, which contains the 'requirements.txt' file and type: 
 
+cd C: \Users\Download\instabot
+
 pip install -r requirements.txt
 
 pip3 install -r requirements.txt
