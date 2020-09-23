@@ -20,6 +20,43 @@ cd InstaBot
 
 ### Instalar Requisitos
 - Baixe o [Python](https://www.python.org/downloads/) e instale (lembre-se de marcar a opção Path).
+- Você deve baixar o [Anaconda](https://www.anaconda.com/products/individual).
+    - Após instalar, abra o Anaconda Prompt (anaconda3) e digite o comando:
+
+```sh
+# Você pode usar esse comando para instalar todas as dependências automaticamente
+# Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
+
+pip install --upgrade pip
+-m pip install --upgrade pip
+
+pip3 install --upgrade pip
+-m pip3 install --upgrade pip
+
+
+pip install -r requirements.txt
+pip3 install -r requirements.txt
+
+
+```
+- Caso tenha algum problema com a instalação automática, faça a instalação manual.
+
+```sh
+# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
+# Atualizando o pip para versão mais recente (opcional)
+pip install --upgrade pip
+
+conda install scrapy
+conda install selenium
+conda install Scrapy
+conda install python-i18n
+conda install PyYAML
+```
+- Todos os procedimentos referentes aos comandos do tópidco [Utilizando!](#utilizando) , devem ser realizados dentro deste prompt. 
+- Você sempre deve utilizar o Bot com Anaconda Prompt.  
+
+
+### Sem Anaconda (Não recomendado)
 
 ```sh
 # Atualizando o pip para versão mais recente (opcional)
@@ -68,33 +105,6 @@ pip3 install python-i18n
 
    
 
-- Caso tenha problemas na instalação do Scrapy, você deve baixar o [Anaconda](https://www.anaconda.com/products/individual).
-    - Após instalar, abra o Anaconda Prompt (anaconda3) e digite o comando:
-
-```sh
-# Você pode usar esse comando para instalar todas as dependências automaticamente
-# Abra o terminal dentro da pasta Instabot, que contem o arquivo 'requirements.txt' e digite o comando: 
-
-pip install -r requirements.txt
-pip3 install -r requirements.txt
-
-
-```
-- Caso tenha algum problema com a instalação automática, faça a instalação manual.
-
-```sh
-# Atenção: se você tiver python 2 instalado, talvez você precise utilize o pip3 ao invés do pip.
-# Atualizando o pip para versão mais recente (opcional)
-pip install --upgrade pip
-
-conda install scrapy
-conda install selenium
-conda install Scrapy
-conda install python-i18n
-conda install PyYAML
-```
-- Todos os procedimentos referentes aos comandos do tópidco [Utilizando!](#utilizando) , devem ser realizados dentro deste prompt. 
-- Você sempre deve utilizar o Bot com Anaconda Prompt.  
 
 ### Instalação WebDriver
 
