@@ -30,13 +30,17 @@ cd C: \Users\Download\instabot
 
 cd C: \Users\Download\instabot
 
+# upgrade pip 
 pip install --upgrade pip
 -m pip install --upgrade pip
 
 pip3 install --upgrade pip
 -m pip3 install --upgrade pip
 
+# install requirements
+conda install --file requirements.txt
 
+# Se o comando conda não funcionar, tente:
 pip install -r requirements.txt
 pip3 install -r requirements.txt
 
